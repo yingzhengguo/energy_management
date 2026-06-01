@@ -7,7 +7,7 @@
                         <el-image style="width: 100px; height: 100px"
                             src="https://api.dicebear.com/7.x/miniavs/svg?seed=9" />
                     </el-descriptions-item>
-                    <el-descriptions-item label="姓名">赖军</el-descriptions-item>
+                    <el-descriptions-item label="姓名">admin</el-descriptions-item>
                     <el-descriptions-item label="电话">18100000000</el-descriptions-item>
                     <el-descriptions-item label="地址">北京市朝阳区</el-descriptions-item>
                     <el-descriptions-item label="个人标签">
